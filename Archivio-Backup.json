@@ -1,7 +1,23 @@
 {
-  "exportedAt": "2026-11-22T14:05:51.087Z",
+  "exportedAt": "2026-12-17T08:51:31.138Z",
   "entries": {
     "musica": [
+      {
+        "title": "Transformer",
+        "creator": "Lou Reed",
+        "subtype": "Album",
+        "genre": "Glam Rock",
+        "year": "1972",
+        "status": "Ascoltato",
+        "rating": 4,
+        "progress": "",
+        "date": "2026-11-22",
+        "notes": "",
+        "image": "",
+        "duration": "36",
+        "id": "qf5bhdi1mwrwtbd9",
+        "createdAt": 1795356347085
+      },
       {
         "title": "Come E' Profondo Il Mare",
         "creator": "Lucio Dalla",
