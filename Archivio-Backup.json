@@ -1,7 +1,23 @@
 {
-  "exportedAt": "2026-12-17T08:51:31.138Z",
+  "exportedAt": "2026-12-19T11:28:26.476Z",
   "entries": {
     "musica": [
+      {
+        "title": "Brothers In Arms",
+        "creator": "Dire Straits",
+        "subtype": "Album",
+        "genre": "Rock",
+        "year": "1985",
+        "status": "Ascoltato",
+        "rating": 5,
+        "progress": "",
+        "date": "2026-12-15",
+        "notes": "",
+        "image": "",
+        "duration": "54",
+        "id": "hq6x9ehtmxrbldlf",
+        "createdAt": 1797497487123
+      },
       {
         "title": "Transformer",
         "creator": "Lou Reed",
