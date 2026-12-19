@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-19T11:29:52.136Z",
+  "exportedAt": "2026-12-19T11:30:32.052Z",
   "entries": {
     "musica": [
       {
@@ -637,11 +637,12 @@
         "status": "Letto",
         "rating": 0,
         "progress": "",
-        "date": "",
+        "date": "2026-12-19",
         "notes": "",
         "image": "",
         "id": "k8gy3dn4ms4zxwz4",
-        "createdAt": 1785263749168
+        "createdAt": 1785263749168,
+        "duration": "384"
       },
       {
         "title": "Batman: Hush",
