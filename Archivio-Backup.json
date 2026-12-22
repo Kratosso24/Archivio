@@ -1,7 +1,23 @@
 {
-  "exportedAt": "2026-12-22T08:22:22.136Z",
+  "exportedAt": "2026-12-22T08:22:45.138Z",
   "entries": {
     "musica": [
+      {
+        "title": "Paolo Conte",
+        "creator": "Paolo Conte",
+        "subtype": "Album",
+        "genre": "Jazz",
+        "year": "1984",
+        "status": "Ascoltato",
+        "rating": 3,
+        "progress": "",
+        "date": "2026-12-21",
+        "notes": "",
+        "image": "",
+        "duration": "36",
+        "id": "jk296rn1mxyfr5ec",
+        "createdAt": 1797927738132
+      },
       {
         "title": "Brothers In Arms",
         "creator": "Dire Straits",
